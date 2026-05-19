@@ -1,0 +1,167 @@
+.dashboard-page {
+  min-height: 100vh;
+  background: #1a1a2e;
+  padding: 16px 16px 0 16px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.dash-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 16px;
+  background: #16213e;
+  border: 2px solid #00ff88;
+  margin-bottom: 12px;
+  box-shadow: 0 0 15px rgba(0,255,136,0.2);
+}
+
+.dash-header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dash-name {
+  font-size: 14px;
+  color: #00ff88;
+  text-shadow: 0 0 10px rgba(0,255,136,0.5);
+}
+
+.dash-join {
+  font-size: 6px;
+  color: #666;
+  letter-spacing: 1px;
+}
+
+.dash-header-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.dash-stage-badge {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.dash-points {
+  font-size: 11px;
+  color: #ffcc00;
+  text-shadow: 0 0 8px rgba(255,204,0,0.5);
+}
+
+.dash-body-age-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.body-age-card {
+  flex: 1;
+  background: #16213e;
+  border: 2px solid #333;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.body-age-label {
+  font-size: 6px;
+  color: #777;
+  letter-spacing: 2px;
+}
+
+.body-age-value {
+  font-size: 24px;
+}
+
+.body-age-real {
+  font-size: 6px;
+  color: #555;
+}
+
+.dash-stats {
+  background: #16213e;
+  border: 2px solid #333;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.dash-section-title {
+  font-size: 8px;
+  color: #555;
+  text-align: center;
+  margin-bottom: 16px;
+  letter-spacing: 4px;
+}
+
+.dash-latest {
+  background: #16213e;
+  border: 2px solid #333;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.dash-latest-date {
+  font-size: 7px;
+  color: #666;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.dash-latest-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.dash-stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 10px;
+  background: #0d0d1a;
+  border: 1px solid #222;
+}
+
+.dash-stat-val {
+  font-size: 18px;
+}
+
+.dash-stat-lbl {
+  font-size: 6px;
+  color: #555;
+  letter-spacing: 1px;
+}
+
+.dash-char-preview {
+  background: #16213e;
+  border: 2px solid #333;
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.dash-char-preview:hover {
+  border-color: #00ff88;
+  box-shadow: 0 0 10px rgba(0,255,136,0.2);
+}
+
+.dash-char-label {
+  font-size: 8px;
+  color: #888;
+  letter-spacing: 2px;
+}
+
+.dash-char-pts {
+  font-size: 10px;
+}

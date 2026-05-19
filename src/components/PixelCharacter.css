@@ -1,0 +1,453 @@
+/* ====== Base pixel-char wrapper ====== */
+.pixel-char {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  min-height: 220px;
+  position: relative;
+  image-rendering: pixelated;
+}
+
+/* ====== EGG ====== */
+.egg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.egg-body {
+  width: 90px;
+  height: 110px;
+  background: #f0f0f0;
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  border: 4px solid #ccc;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.2);
+  animation: eggWobble 3s ease-in-out infinite;
+}
+
+@keyframes eggWobble {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+
+.egg-eye {
+  width: 12px;
+  height: 12px;
+  background: #222;
+  border-radius: 50%;
+  position: absolute;
+  top: 40px;
+}
+.egg-eye--left { left: 22px; }
+.egg-eye--right { right: 22px; }
+
+.egg-mouth {
+  position: absolute;
+  bottom: 28px;
+  width: 20px;
+  height: 6px;
+  border: 3px solid #888;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+}
+
+/* ====== HATCHLING ====== */
+.hatchling {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hatch-body {
+  width: 60px;
+  height: 60px;
+  background: #ffd700;
+  border-radius: 50%;
+  border: 4px solid #cc9900;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  box-shadow: 0 0 15px rgba(255,215,0,0.4);
+  animation: hatchBob 1.5s ease-in-out infinite;
+}
+
+@keyframes hatchBob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+.hatch-eye {
+  width: 8px;
+  height: 8px;
+  background: #222;
+  border-radius: 50%;
+  position: absolute;
+  top: 18px;
+}
+.hatch-eye--left { left: 12px; }
+.hatch-eye--right { right: 12px; }
+
+.hatch-beak {
+  position: absolute;
+  bottom: 12px;
+  width: 12px;
+  height: 6px;
+  background: #ff9900;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+
+.hatch-shell {
+  position: absolute;
+  top: 30px;
+  width: 28px;
+  height: 30px;
+  background: #eee;
+  border: 3px solid #ccc;
+  border-radius: 50% 50% 0 0;
+  z-index: 1;
+}
+.hatch-shell--left { left: -8px; transform: rotate(-20deg); }
+.hatch-shell--right { right: -8px; transform: rotate(20deg); }
+
+.hatch-arm {
+  position: absolute;
+  top: 55px;
+  width: 6px;
+  height: 30px;
+  background: #ffd700;
+  border: 2px solid #cc9900;
+  border-radius: 3px;
+  z-index: 1;
+}
+.hatch-arm--left { left: -4px; transform: rotate(-30deg); }
+.hatch-arm--right { right: -4px; transform: rotate(30deg); }
+
+.hatch-legs {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}
+.hatch-leg {
+  width: 8px;
+  height: 20px;
+  background: #ff9900;
+  border: 2px solid #cc6600;
+  border-radius: 0 0 4px 4px;
+}
+
+/* ====== PERSON BASE ====== */
+.person {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.person-head {
+  width: 50px;
+  height: 50px;
+  background: #ffcc88;
+  border: 3px solid #cc8844;
+  border-radius: 4px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.person-eye {
+  width: 6px;
+  height: 6px;
+  background: #222;
+  border-radius: 50%;
+  position: absolute;
+  top: 16px;
+}
+.person-eye--left { left: 10px; }
+.person-eye--right { right: 10px; }
+
+.person-mouth {
+  position: absolute;
+  bottom: 10px;
+  width: 16px;
+  height: 4px;
+  border-radius: 2px;
+  background: #884422;
+}
+
+.person-mouth.determined {
+  width: 18px;
+  height: 3px;
+  background: #333;
+  bottom: 10px;
+}
+
+.person-mouth.fierce {
+  width: 22px;
+  height: 5px;
+  background: #cc2200;
+  clip-path: polygon(0 100%, 25% 0, 50% 100%, 75% 0, 100% 100%);
+  bottom: 8px;
+}
+
+.person-body {
+  display: flex;
+  align-items: center;
+  margin-top: 2px;
+}
+
+.person-torso {
+  width: 48px;
+  height: 60px;
+  background: #4444cc;
+  border: 3px solid #2222aa;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.person-arm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.person-arm.small { width: 14px; height: 50px; background: #ffcc88; border: 2px solid #cc8844; }
+.person-arm.medium { width: 18px; height: 56px; background: #ffcc88; border: 2px solid #cc8844; border-radius: 4px; }
+.person-arm.large { width: 24px; height: 62px; background: #ffcc88; border: 2px solid #cc8844; border-radius: 6px; }
+.person-arm.xl { width: 30px; height: 68px; background: #ffcc88; border: 2px solid #cc8844; border-radius: 8px; }
+
+.muscle-bump {
+  width: 100%;
+  height: 16px;
+  background: rgba(255,255,255,0.25);
+  border-radius: 50%;
+  margin-top: 8px;
+}
+.muscle-bump.large { height: 22px; margin-top: 10px; }
+.muscle-bump.xl { height: 28px; margin-top: 12px; }
+
+.person-legs {
+  display: flex;
+  gap: 4px;
+  margin-top: 2px;
+}
+
+.person-leg {
+  width: 20px;
+  height: 50px;
+  background: #2244aa;
+  border: 2px solid #112288;
+  border-radius: 0 0 4px 4px;
+}
+
+/* ====== FIGHTER ====== */
+.fighter-head {
+  width: 54px;
+  height: 54px;
+  background: #ffbb77;
+  border-color: #bb7733;
+}
+
+.fighter-band {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 10px;
+  background: #cc2200;
+  border-radius: 2px 2px 0 0;
+}
+
+.fighter-torso {
+  width: 54px;
+  height: 68px;
+  background: #cc2200;
+  border-color: #991100;
+}
+
+.fighter-leg {
+  width: 22px;
+  height: 56px;
+  background: #111;
+  border-color: #000;
+}
+
+/* ====== CHAMPION ====== */
+.champion {
+  position: relative;
+}
+
+.fire-effect {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  height: 60px;
+  pointer-events: none;
+}
+
+.flame {
+  position: absolute;
+  bottom: 0;
+  width: 14px;
+  background: linear-gradient(to top, #ff4400, #ff9900, #ffff00, transparent);
+  border-radius: 50% 50% 20% 20%;
+  animation: flameAnim 0.6s ease-in-out infinite alternate;
+}
+
+@keyframes flameAnim {
+  0% { height: 30px; opacity: 0.9; transform: scaleX(1); }
+  100% { height: 55px; opacity: 1; transform: scaleX(0.8); }
+}
+
+.champion-head {
+  width: 58px;
+  height: 58px;
+  background: #ffaa55;
+  border: 3px solid #dd7700;
+  box-shadow: 0 0 15px rgba(255,150,0,0.6);
+}
+
+.glow-eye {
+  background: #ff4400;
+  box-shadow: 0 0 6px #ff4400;
+}
+
+.champion-crown {
+  position: absolute;
+  top: -18px;
+  font-size: 14px;
+  color: #ffd700;
+  text-shadow: 0 0 8px #ffd700;
+  letter-spacing: -2px;
+  font-family: monospace;
+}
+
+.champion-torso {
+  width: 62px;
+  height: 72px;
+  background: #880000;
+  border-color: #550000;
+  box-shadow: 0 0 10px rgba(255,50,0,0.3);
+}
+
+.champion-leg {
+  width: 26px;
+  height: 60px;
+  background: #330000;
+  border-color: #111;
+}
+
+/* ====== LEGEND ====== */
+.legend {
+  position: relative;
+}
+
+.legend-aura {
+  position: absolute;
+  inset: -30px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,215,0,0.3) 0%, transparent 70%);
+  animation: auraPulse 2s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes auraPulse {
+  0%, 100% { transform: scale(1); opacity: 0.6; }
+  50% { transform: scale(1.15); opacity: 1; }
+}
+
+.legend-stars {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.legend-star {
+  position: absolute;
+  color: #ffd700;
+  font-size: 12px;
+  animation: starOrbit 4s linear infinite;
+  text-shadow: 0 0 8px #ffd700;
+}
+
+@keyframes starOrbit {
+  0% { opacity: 0; transform: rotate(0deg) translateY(-80px) scale(0.5); }
+  20% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { opacity: 0; transform: rotate(360deg) translateY(-80px) scale(0.5); }
+}
+
+.legend-head {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #ffd700, #ffaa00);
+  border: 3px solid #cc8800;
+  box-shadow: 0 0 25px rgba(255,215,0,0.8), 0 0 50px rgba(255,215,0,0.4);
+}
+
+.legend-eye {
+  background: #fff;
+  box-shadow: 0 0 10px #fff, 0 0 20px #ffd700;
+  width: 8px;
+  height: 8px;
+}
+
+.legend-mouth {
+  position: absolute;
+  bottom: 10px;
+  width: 20px;
+  height: 6px;
+  border-radius: 2px;
+  background: linear-gradient(to right, #ff8800, #ffd700);
+  box-shadow: 0 0 6px #ffd700;
+}
+
+.legend-halo {
+  position: absolute;
+  top: -22px;
+  font-size: 24px;
+  color: #ffd700;
+  text-shadow: 0 0 12px #ffd700, 0 0 24px #ffd700;
+  animation: haloSpin 3s linear infinite;
+}
+
+@keyframes haloSpin {
+  0% { transform: rotateX(70deg) rotate(0deg); }
+  100% { transform: rotateX(70deg) rotate(360deg); }
+}
+
+.legend-torso {
+  width: 68px;
+  height: 76px;
+  background: linear-gradient(135deg, #8800cc, #4400aa);
+  border-color: #330088;
+  box-shadow: 0 0 20px rgba(136,0,204,0.5);
+}
+
+.legend-leg {
+  width: 28px;
+  height: 64px;
+  background: linear-gradient(to bottom, #220044, #110022);
+  border-color: #110033;
+  box-shadow: 0 0 8px rgba(136,0,204,0.4);
+}
+
+/* ====== BEGINNER ====== */
+.beginner .person-torso {
+  background: #2288cc;
+  border-color: #1166aa;
+}

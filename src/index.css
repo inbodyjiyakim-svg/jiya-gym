@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Press Start 2P', 'Courier New', monospace;
+  background: #1a1a2e;
+  color: #e0e0e0;
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: unset;
+  image-rendering: pixelated;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #00ff88;
+}
+
+button {
+  font-family: 'Press Start 2P', monospace;
+}
+
+input {
+  font-family: 'Press Start 2P', monospace;
+}
+
+a {
+  color: #00ff88;
+  text-decoration: none;
+}

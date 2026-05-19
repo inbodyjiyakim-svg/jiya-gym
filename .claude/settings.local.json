@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd \"C:\\\\Users\\\\user\\\\Desktop\\\\jiya-gym\"; $env:CI=\"false\"; npx react-scripts build 2>&1 | Select-Object -Last 20)",
+      "PowerShell(cd \"C:\\\\Users\\\\user\\\\Desktop\\\\jiya-gym\\\\backend\"; Start-Process powershell -ArgumentList \"-NoExit\", \"-Command\", \"cd 'C:\\\\Users\\\\user\\\\Desktop\\\\jiya-gym\\\\backend'; node server.js\" -WindowStyle Normal)",
+      "PowerShell(cd \"C:\\\\Users\\\\user\\\\Desktop\\\\jiya-gym\"; Start-Process powershell -ArgumentList \"-NoExit\", \"-Command\", \"cd 'C:\\\\Users\\\\user\\\\Desktop\\\\jiya-gym'; npm start\" -WindowStyle Normal)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\user\\\\Desktop\\\\jiya-gym\\\\src\" -Recurse | Where-Object { -not $_.PSIsContainer } | Select-Object FullName)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\user\\\\Desktop\\\\jiya-gym\\\\src\" -Recurse -File | ForEach-Object { $_.FullName.Replace\\(\"C:\\\\Users\\\\user\\\\Desktop\\\\jiya-gym\\\\src\\\\\",\"\"\\) })",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\user\\\\Desktop\\\\jiya-gym\\\\backend\" -File | ForEach-Object { $_.Name })",
+      "PowerShell(Stop-Process *)",
+      "WebFetch(domain:apiind.lookinbody.com)",
+      "PowerShell(winget install *)",
+      "PowerShell(git *)"
+    ]
+  }
+}
